@@ -1,0 +1,3 @@
+Propuesta financiera para el desarrollo de la industria africana, basado en la demanda externa de minerales críticos y su transformación, y la demanda interna de la agroinductria...
+[africa_tres_oceanos_libro_ilustrado.pdf](https://github.com/user-attachments/files/31635155/africa_tres_oceanos_libro_ilustrado.pdf)
+
